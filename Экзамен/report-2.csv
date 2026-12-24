@@ -1,0 +1,10 @@
+key,count,first_seen,last_seen,title
+browser:safari:PersonalMonitor,6,2026-12-24T08:44:49,2026-12-24T09:25:13,PersonalMonitor
+app:code,6,2026-12-24T08:45:22,2026-12-24T09:24:38,monitor [odFKZS].py
+browser:safari:Идёт звонок · Яндекс Телемост,6,2026-12-24T08:48:12,2026-12-24T09:25:08,Идёт звонок · Яндекс Телемост
+app:soffice,3,2026-12-24T08:45:55,2026-12-24T09:24:05,soffice
+browser:safari:Setup,2,2026-12-24T08:43:58,2026-12-24T08:44:30,Setup
+app:usernotificationcenter,1,2026-12-24T08:43:32,2026-12-24T08:43:32,usernotificationcenter
+browser:safari:__no_title__,1,2026-12-24T08:43:56,2026-12-24T08:43:56,[safari] (нет заголовка)
+app:system settings,1,2026-12-24T08:44:22,2026-12-24T08:44:22,system settings
+browser:safari:Вход,1,2026-12-24T08:44:43,2026-12-24T08:44:43,Вход
